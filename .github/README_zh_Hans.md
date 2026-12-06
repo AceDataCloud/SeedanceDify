@@ -2,13 +2,13 @@
 
 # Seedance Dify 插件：手把手教程
 
-**Seedance** 是可独立安装的 Ace 服务集成，不代表 Seedance 官方账号或背书。插件免费，实际请求按 Ace 账号权限和当前价格计费。
+> **版本提示：**以下是当前源码包的显示名。已发布的旧市场版及历史截图可能仍显示旧名称；安装时请核对作者 `acedatacloud`。
 
-**0.0.4 版本说明：**安装此版本后可看到明确的提供方标题、市场分类和界面内 Applications 获取 Key 链接。请核对工作区版本及[市场入口](https://marketplace.dify.ai/plugin/acedatacloud/seedance)；市场或已安装旧包可能仍显示此前标题。保留的截图是真实历史界面，不是本次元数据更新的新截图。
+**Seedance** 是可独立安装的 Ace 服务集成，不代表 Seedance 官方账号或背书。插件免费，实际请求按 Ace 账号权限和当前价格计费。
 
 生成一段短视频并取得完成后的文件。从获取 Key 开始，按下面步骤在 Dify 中看到第一次结果。截图来自 Dify CE 1.17.1 英文界面；新版本可能调整菜单位置。
 
-[English](README.md) · [当前模型和价格](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=seedancedify_readme_pricing)
+[English](README.md) · [当前模型和价格](https://platform.acedata.cloud/models?utm_source=github&utm_medium=referral&utm_campaign=evergreen)
 
 ## 1. 安装正确的插件
 
@@ -20,7 +20,7 @@
 
 ## 2. 获取能调用该服务的 API Key
 
-1. 登录 [Ace Data Cloud → 我的应用](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen&utm_content=seedancedify_readme_api_key)。
+1. 登录 [Ace Data Cloud → 我的应用](https://platform.acedata.cloud/console/applications?utm_source=github&utm_medium=referral&utm_campaign=evergreen)。
 2. 找到 **通用应用**。通用应用 Key 可用于账号有权使用的多个服务；服务专用 Key 仅限对应服务。本教程需要核对 **Seedance** 的调用权限、余额和当前价格。
 3. 如果 **通用应用** 卡片上没有 Key，先点击 **创建 API Key**。然后点击图中 **①复制** 使用当前 Key；要给 Dify 单独创建一个 Key，点击 **②管理密钥**，再点右上角 **创建**。
 
