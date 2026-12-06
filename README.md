@@ -2,7 +2,9 @@
 
 Create Seedance videos from text or supported image, audio and video references. **Seedance** is the independently installable Ace integration, not an official Seedance account or endorsement.
 
-[Simplified Chinese](https://github.com/AceDataCloud/SeedanceDify/blob/main/readme/README_zh_Hans.md) · [Service and pricing](https://platform.acedata.cloud/services/762c5fd0-a81e-4c59-b9fe-16bcffad7d4a?utm_source=dify&utm_medium=referral&utm_campaign=evergreen) · [Download workflow](https://raw.githubusercontent.com/AceDataCloud/SeedanceDify/main/docs/quickstart.dify.yml)
+[Simplified Chinese](https://github.com/AceDataCloud/SeedanceDify/blob/main/readme/README_zh_Hans.md) · [Service and pricing](https://platform.acedata.cloud/services/762c5fd0-a81e-4c59-b9fe-16bcffad7d4a?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
+
+> **Generate your first video.** Install the plugin and configure your Ace API key. [Import the example workflow](https://raw.githubusercontent.com/AceDataCloud/SeedanceDify/v0.1.2/docs/quickstart.dify.yml) in Studio, select your credential, and choose **Test Run**. Open the video link in `media_urls`. If the task is pending, look up the original `task_id`.
 
 ## 1. Install
 
@@ -119,8 +121,6 @@ Actual run example; your task ID and media URL will differ.
 | HTTP 429 | Wait, reduce concurrency and check service limits; do not enable automatic paid retries. |
 | Timeout / 5xx / failed task | Inspect the original task or request history before resubmitting. Contact support with task/trace ID, never your key. |
 | Media link will not load | Check the task is terminal and the returned link is accessible from the Dify server/browser. |
-
-[Download the ready-to-import workflow](https://github.com/AceDataCloud/SeedanceDify/raw/refs/heads/main/docs/quickstart.dify.yml). Import it in Studio, then configure your own key; the file contains no credentials.
 
 ## Privacy, cost and support
 
