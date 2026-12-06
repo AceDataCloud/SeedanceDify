@@ -6,7 +6,13 @@ Create Seedance videos from text or supported image, audio and video references.
 
 ## 1. Install
 
-Install [Seedance](https://marketplace.dify.ai/plugin/acedatacloud/seedance) from Dify Marketplace. For a local install, download the `.difypkg` from [GitHub Releases](https://github.com/AceDataCloud/SeedanceDify/releases/latest) and choose **Plugins → Install Plugins → Local Package** if your workspace supports local packages. In the Marketplace version, search for publisher `acedatacloud` and plugin ID `seedance`.
+### Install from Dify Marketplace
+
+Open [Seedance](https://marketplace.dify.ai/plugin/acedatacloud/seedance) in Dify Marketplace, select **Install**, and choose your workspace. In the plugin list, look for publisher `acedatacloud` and plugin ID `seedance`.
+
+### Install a local package
+
+If your workspace allows local packages, download the `.difypkg` from [GitHub Releases](https://github.com/AceDataCloud/SeedanceDify/releases/latest). In Dify, choose **Plugins → Install Plugins → Local Package** and upload the file.
 
 The plugin needs outbound HTTPS access to `api.acedata.cloud`.
 
