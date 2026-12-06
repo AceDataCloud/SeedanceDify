@@ -1,28 +1,26 @@
 # Seedance for Dify
 
-**Seedance** is the independently installable Ace integration, not an official Seedance account or endorsement. The plugin is free; service requests follow your Ace account permissions and current pricing.
+Create Seedance videos from text or supported image, audio and video references. **Seedance** is the independently installable Ace integration, not an official Seedance account or endorsement.
 
-Generate a short video and retrieve its completed file.
-
-[Read in Simplified Chinese](https://github.com/AceDataCloud/SeedanceDify/blob/main/readme/README_zh_Hans.md) · [API and pricing](https://platform.acedata.cloud/models?utm_source=dify&utm_medium=referral&utm_campaign=evergreen)
+[Simplified Chinese](https://github.com/AceDataCloud/SeedanceDify/blob/main/readme/README_zh_Hans.md) · [Service and pricing](https://platform.acedata.cloud/services/762c5fd0-a81e-4c59-b9fe-16bcffad7d4a?utm_source=dify&utm_medium=referral&utm_campaign=evergreen) · [Download workflow](https://raw.githubusercontent.com/AceDataCloud/SeedanceDify/main/docs/quickstart.dify.yml)
 
 ## 1. Install
 
-Open [Seedance](https://marketplace.dify.ai/plugin/acedatacloud/seedance) in Dify Marketplace, choose **Install**, and select your workspace. In Dify, open **Integrations → Tools → Tool Plugin → Seedance**.
+Install [Seedance](https://marketplace.dify.ai/plugin/acedatacloud/seedance) from Dify Marketplace. For a local install, download the `.difypkg` from [GitHub Releases](https://github.com/AceDataCloud/SeedanceDify/releases/latest) and choose **Plugins → Install Plugins → Local Package** if your workspace supports local packages. In the Marketplace version, search for publisher `acedatacloud` and plugin ID `seedance`.
 
-If your Dify server cannot open Marketplace, ask its administrator to enable outbound access and plugin installation. The plugin needs HTTPS to `api.acedata.cloud`.
+The plugin needs outbound HTTPS access to `api.acedata.cloud`.
 
 ![Installed plugin in Dify](https://raw.githubusercontent.com/AceDataCloud/SeedanceDify/ba8338fa035907677c2613c2087d75c9bdb41bc2/_assets/tutorial/01-installed.png)
 
 ## 2. Get an API key with the correct access
 
 1. Sign in at [Ace Data Cloud → Applications](https://platform.acedata.cloud/console/applications?utm_source=dify&utm_medium=referral&utm_campaign=evergreen).
-2. Find **General application**. Its API key can access multiple services your account is entitled to use. A service-specific key is limited to that service. For this tutorial, check **Seedance** access and current pricing/balance before generating.
-3. If the **General application** card shows no key, select **Create API Key** first. Then click the copy icon marked **1** below to reuse the selected key. To create a separate Dify key, click **Manage Keys** marked **2**, then **Create**.
+2. Find **General Application**. If it is missing, choose **Initialize General Application**. Its API key can access multiple services your account is entitled to use. A service-specific key is limited to that service. Before the first run, check **Seedance** access and current pricing and balance.
+3. If the **General Application** card shows no key, select **Create API Key** first. Then click the copy icon marked **1** below to reuse the selected key. To create a separate Dify key, click **Manage Keys** marked **2**, then **Create**.
 
 ![Copy an existing API key or open Manage Keys](https://raw.githubusercontent.com/AceDataCloud/SeedanceDify/ba8338fa035907677c2613c2087d75c9bdb41bc2/_assets/tutorial/get-api-key-en.png)
 
-4. For a separate key created through **Manage Keys**, give it a name, such as `Dify tutorial`. Set expiration and usage/API restrictions only as needed, then click **Create**. Return to the key list or application card and copy the key. If **Allowed APIs** is enabled, include both the generation and task-query APIs used here: `/seedance/tasks`, `/seedance/videos`.
+4. For a separate key created through **Manage Keys**, give it a name, such as `Dify`. Set expiration and usage/API restrictions only as needed, then click **Create**. Return to the key list or application card and copy the key. If **Allowed APIs** is enabled, include both the generation and task-query APIs used here: `/seedance/tasks`, `/seedance/videos`.
 
 ![Create an optional separate key](https://raw.githubusercontent.com/AceDataCloud/SeedanceDify/ba8338fa035907677c2613c2087d75c9bdb41bc2/_assets/tutorial/create-api-key-en.png)
 
@@ -110,7 +108,7 @@ Actual run example; your task ID and media URL will differ.
 | What you see | What to do |
 |---|---|
 | Authorization fails / 401 or 403 | Copy the full API token, remove `Bearer `, check service access, balance, expiration and Allowed APIs. |
-| Invalid parameter / 400 | Copy the exact example model, action, resolution and JSON shape. Do not combine unrelated action fields. |
+| Invalid parameter / 400 | Check the selected model against duration, resolution and reference types. For the first run, keep references empty. |
 | `pending` or an empty media list | Query the same task ID again. Never regenerate just to poll. |
 | HTTP 429 | Wait, reduce concurrency and check service limits; do not enable automatic paid retries. |
 | Timeout / 5xx / failed task | Inspect the original task or request history before resubmitting. Contact support with task/trace ID, never your key. |
